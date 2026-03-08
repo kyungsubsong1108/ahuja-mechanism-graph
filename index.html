@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<title>Ahuja Mechanism Knowledge Graph</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    background:#0d1117; color:#c9d1d9;
+    font-family:'Segoe UI',system-ui,sans-serif;
+    display:flex; justify-content:center; align-items:center;
+    min-height:100vh; flex-direction:column; gap:30px;
+  }
+  h1 { color:#f0f6fc; font-size:28px; margin-bottom:10px; }
+  p { color:#8b949e; font-size:15px; max-width:600px; text-align:center; line-height:1.6; }
+  .cards { display:flex; gap:24px; margin-top:20px; }
+  a.card {
+    display:block; background:#161b22; border:1px solid #30363d;
+    border-radius:12px; padding:30px 40px; text-decoration:none;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  a.card:hover { border-color:#58a6ff; transform:translateY(-2px); }
+  a.card h2 { color:#58a6ff; font-size:18px; margin-bottom:8px; }
+  a.card p { color:#8b949e; font-size:13px; text-align:left; }
+  .footer { color:#484f58; font-size:12px; margin-top:40px; }
+</style>
+</head><body>
+<h1>Ahuja Mechanism Knowledge Graph</h1>
+<p>Interactive visualizations of causal mechanisms extracted from 27 papers by Gautam Ahuja using LLM-based hypothesis decomposition.</p>
+<p style="font-size:13px;">Kyungsub Song | Purdue University | 2026 Spring Strategy Seminar</p>
+
+<div class="cards">
+  <a class="card" href="mechanism_only_graph.html">
+    <h2>Mechanism Graph</h2>
+    <p>207 constructs, 334 causal edges.<br>
+    Nodes: IV, DV, mechanisms, moderators.<br>
+    Direction arrows, paper grouping circles.</p>
+  </a>
+  <a class="card" href="timeline_graph.html">
+    <h2>Timeline Graph</h2>
+    <p>Year-by-year animation showing how<br>
+    Ahuja's mechanism graph grew from<br>
+    1996 to 2021.</p>
+  </a>
+</div>
+
+<div class="footer">Built with vis.js | Data extracted via Gemini + Cerebras</div>
+</body></html>
